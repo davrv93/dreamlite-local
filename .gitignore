@@ -1,0 +1,5 @@
+# pesos del modelo (no se redistribuyen: preparar.sh los descarga) e imágenes generadas
+models/
+images/
+__pycache__/
+.DS_Store
