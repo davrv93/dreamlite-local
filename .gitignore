@@ -3,3 +3,4 @@ models/
 images/
 __pycache__/
 .DS_Store
+.venv/

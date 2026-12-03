@@ -1,0 +1,9 @@
+# Motor PyTorch (Windows y Linux). En Mac Apple Silicon se usa MFLUX y esto no hace falta.
+torch>=2.6
+torchvision
+diffusers[torch]>=0.42.1
+transformers>=4.57
+accelerate>=0.31
+huggingface_hub>=1.32
+safetensors
+pillow
